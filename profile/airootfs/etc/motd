@@ -1,5 +1,7 @@
-Welcome to OrivelleOS 0.1.0
+Welcome to OrivelleOS 0.1.1
 
-The first live image contains the Orivelle compositor host and Liquid Glass
-design tokens. Start the development host with: orivelle-compositor
+This image is derived from ArchISO's official releng profile.
+Development commands:
+  orivelle-compositor   start the nested Wayland compositor
+  orivelleos             Orivelle package deployment CLI
 

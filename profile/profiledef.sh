@@ -4,8 +4,8 @@
 iso_name="orivelle"
 iso_label="ORIVELLE_$(date --date="@${SOURCE_DATE_EPOCH:-$(date +%s)}" +%Y%m)"
 iso_publisher="OrivelleOS"
-iso_application="OrivelleOS live environment"
-iso_version="0.1.0"
+iso_application="OrivelleOS official releng live image"
+iso_version="0.1.1"
 install_dir="arch"
 bootmodes=('bios.syslinux'
            'uefi.systemd-boot')
