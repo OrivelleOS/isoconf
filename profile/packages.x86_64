@@ -1,0 +1,13 @@
+base
+linux
+linux-firmware
+networkmanager
+mesa
+wayland
+xorg-xwayland
+libinput
+libxkbcommon
+syslinux
+sudo
+vim
+

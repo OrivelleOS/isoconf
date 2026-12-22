@@ -1,0 +1,21 @@
+pkgname=orivelle-compositor
+pkgver=0.1.0
+pkgrel=1
+pkgdesc='Wayland compositor and XWayland host for OrivelleOS'
+arch=('x86_64')
+license=('GPL3')
+makedepends=('cargo' 'wayland' 'libinput' 'libseat' 'mesa' 'libxkbcommon' 'xorg-xwayland')
+depends=('libinput' 'libseat' 'libxkbcommon' 'mesa' 'wayland')
+source=('orivelle-compositor')
+b2sums=('SKIP')
+
+build() {
+  cd "$srcdir/orivelle-compositor"
+  cargo build --release --locked
+}
+
+package() {
+  cd "$srcdir/orivelle-compositor"
+  install -Dm755 target/release/orivelle-compositor "$pkgdir/usr/bin/orivelle-compositor"
+}
+

@@ -1,0 +1,5 @@
+Welcome to OrivelleOS 0.1.0
+
+The first live image contains the Orivelle compositor host and Liquid Glass
+design tokens. Start the development host with: orivelle-compositor
+
